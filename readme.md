@@ -2,7 +2,8 @@
 
 A complete collection of attack scenarios from the [Damn Vulnerable Drone](https://github.com/nicholasaleks/Damn-Vulnerable-Drone) wiki, organized for use with NotebookLM and security research.
 
-**Source:** https://github.com/nicholasaleks/Damn-Vulnerable-Drone/wiki/Attack-Scenarios
+<img width="1774" height="887" alt="main" src="https://github.com/user-attachments/assets/a19997fa-251b-4822-be51-65eb2046af96" />
+
 
 ---
 
