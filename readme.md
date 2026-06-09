@@ -56,6 +56,12 @@ A complete collection of attack scenarios from the [Damn Vulnerable Drone](https
 | 19 | FTP Eavesdropping | [19-FTP-Eavesdropping.md](./19-FTP-Eavesdropping.md) |
 | 25 | ROS 2 Topic Replay | [25-ROS2-Topic-Replay.md](./25-ROS2-Topic-Replay.md) |
 
+## Case Studies & Research
+
+| # | Scenario | File |
+|---|----------|------|
+| 26 | Parrot ANAFI Penetration Testing | [26-Parrot-ANAFI-Case-Study.md](./26-Parrot-ANAFI-Case-Study.md) |
+
 ---
 
 ## About This Collection
